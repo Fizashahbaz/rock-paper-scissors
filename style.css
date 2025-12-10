@@ -1,0 +1,33 @@
+body {
+  background-image: url(./coverage/360_F_84602505_CbgZtlxEktGN0wfLfTQMuRNvBau4mujo.jpg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  height: 100vh;
+}
+h1 {
+  color: rgb(42, 46, 46);
+}
+.container {
+  background-color: white;
+  /* background: transparent; */
+  width: 400px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 20px (0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+#btn {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1.5em;
+}
+#score {
+  font-size: 1.2em;
+}
+
+#result {
+  font-size: 1.2em;
+  margin: 10px;
+}
